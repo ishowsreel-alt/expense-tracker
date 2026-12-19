@@ -1,0 +1,6 @@
+{
+  "name": "PocketWise — Student Budget Coach",
+  "description": "Smart personal finance management platform and AI budget coach built for college students to track expenses, detect recurring leaks, manage subscriptions, and build lasting saving habits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
